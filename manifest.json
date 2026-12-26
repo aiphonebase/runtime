@@ -1,5 +1,5 @@
 {
-  "version": "v0.3.12",
+  "version": "v0.3.13",
   "assets": [
     {
       "platform": "windows",
@@ -27,22 +27,22 @@
       "platform": "linux",
       "arch": "x64",
       "kind": "preview",
-      "version": "0.2.4",
-      "note": "需 glibc 2.38+、Chromium 和 libjansson.so.4。离线运行 ./phone-linux --phone-network。",
+      "version": "0.2.5",
+      "note": "解压后以普通用户运行 python3 install.py，注册网页唤起。需 glibc 2.38+、Chromium、libjansson、GIO、xdg-utils 和 gdbus。离线设置可用 ./phone-linux --phone-network。",
       "path": "linux/phone-linux-x64.tar.gz",
-      "sha256": "ec6989c4e09c37432a87ad90f3498d4474a095c99d6c666cedd6e944463815f8",
-      "bytes": 28663,
+      "sha256": "12b5f8cf24a8c88899f92eafa6355c864f3e2856f3e1969bca8dad038ccc88b7",
+      "bytes": 31202,
       "cdn": true
     },
     {
       "platform": "linux",
       "arch": "arm64",
       "kind": "preview",
-      "version": "0.2.4",
-      "note": "需 glibc 2.38+、Chromium 和 libjansson.so.4。离线运行 ./phone-linux --phone-network。",
+      "version": "0.2.5",
+      "note": "解压后以普通用户运行 python3 install.py，注册网页唤起。需 glibc 2.38+、Chromium、libjansson、GIO、xdg-utils 和 gdbus。离线设置可用 ./phone-linux --phone-network。",
       "path": "linux/phone-linux-arm64.tar.gz",
-      "sha256": "67739a93b568914862f0a4388faccf7d9a332484737b8e5220d3d95eab45f73f",
-      "bytes": 28812,
+      "sha256": "a0a7f9b96975bc7c25d1bf40b6538036f905aead0e247ec8849159ad4f28aa6e",
+      "bytes": 31207,
       "cdn": true
     },
     {
