@@ -1,0 +1,82 @@
+{
+  "version": "v0.3.8",
+  "assets": [
+    {
+      "platform": "windows",
+      "arch": "x64",
+      "kind": "preview",
+      "version": "0.3.5",
+      "note": "需 WebView2 Runtime。解压整个目录后运行 phone-desktop.exe，应用未签名。",
+      "path": "windows/phone-windows.zip",
+      "sha256": "e789d97e6390ec4f4ef5a9e5b3a1237597fea6a55b5188793a65e66d5dd78e31",
+      "bytes": 1054764,
+      "cdn": true
+    },
+    {
+      "platform": "macos",
+      "arch": "arm64",
+      "kind": "preview",
+      "version": "0.3.8",
+      "note": "Apple Silicon 预览版，临时签名，未经 Apple 公证。请勿覆盖已有登录版。",
+      "path": "macos/phone-mac.zip",
+      "sha256": "55be4e9322e4017210ca9a6b543c45b8936686111e5839c0a31af7c2cb3c670b",
+      "bytes": 947222,
+      "cdn": true
+    },
+    {
+      "platform": "linux",
+      "arch": "x64",
+      "kind": "preview",
+      "version": "0.2.0",
+      "note": "需 glibc 2.38+、Chromium 和 libjansson.so.4。解压后运行 phone-linux。",
+      "path": "linux/phone-linux-x64.tar.gz",
+      "sha256": "a28c2da5f8079d8a3a2266c6d2c6b155c87d6ddb7434d2766d794c57de984cf4",
+      "bytes": 13315,
+      "cdn": true
+    },
+    {
+      "platform": "linux",
+      "arch": "arm64",
+      "kind": "preview",
+      "version": "0.2.0",
+      "note": "需 glibc 2.38+、Chromium 和 libjansson.so.4。解压后运行 phone-linux。",
+      "path": "linux/phone-linux-arm64.tar.gz",
+      "sha256": "a4f406d00774f495da01d4d0fdb7994ae8ef830228396c9c6b263106d770d957",
+      "bytes": 13350,
+      "cdn": true
+    },
+    {
+      "platform": "android",
+      "arch": "universal",
+      "kind": "preview",
+      "version": "0.1.1",
+      "note": "Android 8 及以上。独立预览签名，可与正式版共存，不继承正式版登录。",
+      "path": "android/phone-preview.apk",
+      "sha256": "0ddc0ce495c333e6d77fb3b8d4eeff912d43b9889c16441a9a70df2c93765300",
+      "bytes": 20823,
+      "cdn": true
+    },
+    {
+      "platform": "ios",
+      "arch": "arm64",
+      "kind": "simulator",
+      "version": "0.2.0",
+      "note": "Apple Silicon，iOS Simulator 16 及以上。",
+      "path": "ios/phone-ios-simulator.zip",
+      "sha256": "8463b29550dd15ad822b1be4050e88e6d60c872bfa53b2feafa72818b526d596",
+      "bytes": 29020,
+      "cdn": true
+    },
+    {
+      "platform": "harmony",
+      "arch": "universal",
+      "kind": "unsigned",
+      "version": "1.0.1",
+      "note": "HarmonyOS API 22 开发包，供 DevEco Studio 调试。",
+      "path": "harmony/phone.hap",
+      "sha256": "7f64015fb46e5666df93608c062902c00748e70d28d9396fe2354100e9a1db24",
+      "bytes": 80955,
+      "cdn": true
+    }
+  ]
+}
