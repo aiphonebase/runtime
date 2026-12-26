@@ -1,5 +1,5 @@
 {
-  "version": "v0.3.13",
+  "version": "v0.3.14",
   "assets": [
     {
       "platform": "windows",
@@ -71,11 +71,11 @@
       "platform": "harmony",
       "arch": "universal",
       "kind": "unsigned",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "note": "HarmonyOS API 22 开发包。首次连接超时可打开原生代理面板。",
       "path": "harmony/phone.hap",
-      "sha256": "6e37634c3019cc24f4c8a60e54e01d1503720030ba8185098daaf25d28dd76a7",
-      "bytes": 131203,
+      "sha256": "99c0970969496d8ebc3b169d42d6a7dab6d7afaa6e3d77a723619f6c6ffb63b0",
+      "bytes": 131139,
       "cdn": true
     }
   ]

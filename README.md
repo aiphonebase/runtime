@@ -9,7 +9,7 @@
 - 本项目采用保守的体积预算。单个文件超过 5 MiB 或单版文件合计超过 15 MiB 时，超预算的包只发布到 GitHub Releases。这是项目约定，不是 CDN 官方配额。已压缩文件不保证能从 Git 增量压缩中获益。
 - 下载后核对 SHA-256。校验值用于发现传输错误，不替代操作系统代码签名。不要在现有登录配置上覆盖不同签名的构建。
 
-## v0.3.13 · Linux 桌面唤起
+## v0.3.14 · 移动端登录
 
 [Phone 客户端下载](https://phone.yxsbase.win/?phone_download=1) · [校验值](SHA256SUMS)
 
@@ -19,12 +19,12 @@
 
 | 平台 | 版本 | 渠道 | 说明 |
 |---|---|---|---|
-| windows x64 | 0.3.12 | [preview](https://github.com/aiphonebase/runtime/releases/download/v0.3.13/PhoneSetup.exe) | 需 WebView2。自签名预览版，系统可能提示未知发布者。首次联网前可从开始菜单打开 Phone Runtime Preview Network。 |
-| macos arm64 | 0.3.12 | [release](https://github.com/aiphonebase/runtime/releases/download/v0.3.13/phone-mac.zip) | Apple Silicon，已通过 Apple 公证。自定义代理需要 macOS 14 或更高版本。离线可用 --phone-network。 |
-| linux x64 | 0.2.5 | [preview](https://github.com/aiphonebase/runtime/releases/download/v0.3.13/phone-linux-x64.tar.gz) | 解压后以普通用户运行 python3 install.py，注册网页唤起。需 glibc 2.38+、Chromium、libjansson、GIO、xdg-utils 和 gdbus。离线设置可用 ./phone-linux --phone-network。 |
-| linux arm64 | 0.2.5 | [preview](https://github.com/aiphonebase/runtime/releases/download/v0.3.13/phone-linux-arm64.tar.gz) | 解压后以普通用户运行 python3 install.py，注册网页唤起。需 glibc 2.38+、Chromium、libjansson、GIO、xdg-utils 和 gdbus。离线设置可用 ./phone-linux --phone-network。 |
-| android universal | 0.1.5 | [preview](https://github.com/aiphonebase/runtime/releases/download/v0.3.13/phone-preview.apk) | Android 8 起，沿用预览签名。长按图标选择「网络代理」，无需登录。自定义代理需支持该功能的 WebView。 |
-| ios arm64 | 0.2.4 | [simulator](https://github.com/aiphonebase/runtime/releases/download/v0.3.13/phone-ios-simulator.zip) | Apple Silicon，iOS 16 及以上。长按图标进入离线面板，iOS 17 起可在系统「设置 → App → Phone」中预设代理。 |
-| harmony universal | 1.0.5 | [unsigned](https://github.com/aiphonebase/runtime/releases/download/v0.3.13/phone.hap) | HarmonyOS API 22 开发包。首次连接超时可打开原生代理面板。 |
+| windows x64 | 0.3.12 | [preview](https://github.com/aiphonebase/runtime/releases/download/v0.3.14/PhoneSetup.exe) | 需 WebView2。自签名预览版，系统可能提示未知发布者。首次联网前可从开始菜单打开 Phone Runtime Preview Network。 |
+| macos arm64 | 0.3.12 | [release](https://github.com/aiphonebase/runtime/releases/download/v0.3.14/phone-mac.zip) | Apple Silicon，已通过 Apple 公证。自定义代理需要 macOS 14 或更高版本。离线可用 --phone-network。 |
+| linux x64 | 0.2.5 | [preview](https://github.com/aiphonebase/runtime/releases/download/v0.3.14/phone-linux-x64.tar.gz) | 解压后以普通用户运行 python3 install.py，注册网页唤起。需 glibc 2.38+、Chromium、libjansson、GIO、xdg-utils 和 gdbus。离线设置可用 ./phone-linux --phone-network。 |
+| linux arm64 | 0.2.5 | [preview](https://github.com/aiphonebase/runtime/releases/download/v0.3.14/phone-linux-arm64.tar.gz) | 解压后以普通用户运行 python3 install.py，注册网页唤起。需 glibc 2.38+、Chromium、libjansson、GIO、xdg-utils 和 gdbus。离线设置可用 ./phone-linux --phone-network。 |
+| android universal | 0.1.5 | [preview](https://github.com/aiphonebase/runtime/releases/download/v0.3.14/phone-preview.apk) | Android 8 起，沿用预览签名。长按图标选择「网络代理」，无需登录。自定义代理需支持该功能的 WebView。 |
+| ios arm64 | 0.2.4 | [simulator](https://github.com/aiphonebase/runtime/releases/download/v0.3.14/phone-ios-simulator.zip) | Apple Silicon，iOS 16 及以上。长按图标进入离线面板，iOS 17 起可在系统「设置 → App → Phone」中预设代理。 |
+| harmony universal | 1.0.6 | [unsigned](https://github.com/aiphonebase/runtime/releases/download/v0.3.14/phone.hap) | HarmonyOS API 22 开发包。首次连接超时可打开原生代理面板。 |
 
 Windows 安装器仅放在 GitHub Releases。Android 预览证书 SHA-256 为 `c9d51e39ae54ceeb573703bf81d2d3a25d7fd134acf3c40bf27db96a52cdc3d7`。
