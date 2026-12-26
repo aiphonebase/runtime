@@ -1,16 +1,16 @@
 {
-  "version": "v0.3.8-mac.1",
+  "version": "v0.3.8-win.1",
   "assets": [
     {
       "platform": "windows",
       "arch": "x64",
       "kind": "preview",
-      "version": "0.3.5",
-      "note": "需 WebView2 Runtime。解压整个目录后运行 phone-desktop.exe，应用未签名。",
-      "path": "windows/phone-windows.zip",
-      "sha256": "e789d97e6390ec4f4ef5a9e5b3a1237597fea6a55b5188793a65e66d5dd78e31",
-      "bytes": 1054764,
-      "cdn": true
+      "version": "0.3.8",
+      "note": "Windows x64 单文件安装器，需 WebView2 Runtime。使用自签名证书，Windows 可能提示未知发布者或阻止运行。",
+      "path": "windows/PhoneSetup.exe",
+      "sha256": "3a529fff5ea30d3581ccff4e43bde71246b24573cf20e88cc2fd0b86012f9bd7",
+      "bytes": 1078856,
+      "cdn": false
     },
     {
       "platform": "macos",
