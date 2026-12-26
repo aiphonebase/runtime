@@ -1,5 +1,5 @@
 {
-  "version": "v0.3.8",
+  "version": "v0.3.8-mac.1",
   "assets": [
     {
       "platform": "windows",
@@ -15,12 +15,12 @@
     {
       "platform": "macos",
       "arch": "arm64",
-      "kind": "preview",
+      "kind": "release",
       "version": "0.3.8",
-      "note": "Apple Silicon 预览版，临时签名，未经 Apple 公证。请勿覆盖已有登录版。",
+      "note": "Apple Silicon 正式版，已通过 Developer ID 签名及 Apple 公证。解压后将 Phone Desktop 拖入「应用程序」。安装前请先退出旧版。",
       "path": "macos/phone-mac.zip",
-      "sha256": "55be4e9322e4017210ca9a6b543c45b8936686111e5839c0a31af7c2cb3c670b",
-      "bytes": 947222,
+      "sha256": "0067cd088feb9dc5587faf1ef71b2529130a0f079942e401cb074a19a37f87c2",
+      "bytes": 984546,
       "cdn": true
     },
     {

@@ -9,18 +9,18 @@
 - 本项目采用保守的体积预算。单个文件超过 5 MiB 或单版文件合计超过 15 MiB 时，超预算的包只发布到 GitHub Releases。这是项目约定，不是 CDN 官方配额。已压缩文件不保证能从 Git 增量压缩中获益。
 - 下载后核对 SHA-256。校验值用于发现传输错误，不替代操作系统代码签名。不要在现有登录配置上覆盖不同签名的构建。
 
-## v0.3.8 · 预览发行批次
+## v0.3.8-mac.1 · macOS 正式版 · 其他平台沿用原测试版本
 
-[自适应下载](https://phone.yxsbase.win/?phone_download=1) · [GitHub Releases](https://github.com/aiphonebase/runtime/releases/tag/v0.3.8) · [校验值](SHA256SUMS)
+[自适应下载](https://phone.yxsbase.win/?phone_download=1) · [GitHub Releases](https://github.com/aiphonebase/runtime/releases/tag/v0.3.8-mac.1) · [校验值](SHA256SUMS)
 
 | 平台 | 版本 | 下载 | 限制 |
 |---|---|---|---|
-| windows x64 | 0.3.5 | [preview](https://github.com/aiphonebase/runtime/releases/download/v0.3.8/phone-windows.zip) | 需 WebView2 Runtime。解压整个目录后运行 phone-desktop.exe，应用未签名。 |
-| macos arm64 | 0.3.8 | [preview](https://github.com/aiphonebase/runtime/releases/download/v0.3.8/phone-mac.zip) | Apple Silicon 预览版，临时签名，未经 Apple 公证。请勿覆盖已有登录版。 |
-| linux x64 | 0.2.0 | [preview](https://github.com/aiphonebase/runtime/releases/download/v0.3.8/phone-linux-x64.tar.gz) | 需 glibc 2.38+、Chromium 和 libjansson.so.4。解压后运行 phone-linux。 |
-| linux arm64 | 0.2.0 | [preview](https://github.com/aiphonebase/runtime/releases/download/v0.3.8/phone-linux-arm64.tar.gz) | 需 glibc 2.38+、Chromium 和 libjansson.so.4。解压后运行 phone-linux。 |
-| android universal | 0.1.1 | [preview](https://github.com/aiphonebase/runtime/releases/download/v0.3.8/phone-preview.apk) | Android 8 及以上。独立预览签名，可与正式版共存，不继承正式版登录。 |
-| ios arm64 | 0.2.0 | [simulator](https://github.com/aiphonebase/runtime/releases/download/v0.3.8/phone-ios-simulator.zip) | Apple Silicon，iOS Simulator 16 及以上。 |
-| harmony universal | 1.0.1 | [unsigned](https://github.com/aiphonebase/runtime/releases/download/v0.3.8/phone.hap) | HarmonyOS API 22 开发包，供 DevEco Studio 调试。 |
+| windows x64 | 0.3.5 | [preview](https://github.com/aiphonebase/runtime/releases/download/v0.3.8-mac.1/phone-windows.zip) | 需 WebView2 Runtime。解压整个目录后运行 phone-desktop.exe，应用未签名。 |
+| macos arm64 | 0.3.8 | [release](https://github.com/aiphonebase/runtime/releases/download/v0.3.8-mac.1/phone-mac.zip) | Apple Silicon 正式版，已通过 Developer ID 签名及 Apple 公证。解压后将 Phone Desktop 拖入「应用程序」。安装前请先退出旧版。 |
+| linux x64 | 0.2.0 | [preview](https://github.com/aiphonebase/runtime/releases/download/v0.3.8-mac.1/phone-linux-x64.tar.gz) | 需 glibc 2.38+、Chromium 和 libjansson.so.4。解压后运行 phone-linux。 |
+| linux arm64 | 0.2.0 | [preview](https://github.com/aiphonebase/runtime/releases/download/v0.3.8-mac.1/phone-linux-arm64.tar.gz) | 需 glibc 2.38+、Chromium 和 libjansson.so.4。解压后运行 phone-linux。 |
+| android universal | 0.1.1 | [preview](https://github.com/aiphonebase/runtime/releases/download/v0.3.8-mac.1/phone-preview.apk) | Android 8 及以上。独立预览签名，可与正式版共存，不继承正式版登录。 |
+| ios arm64 | 0.2.0 | [simulator](https://github.com/aiphonebase/runtime/releases/download/v0.3.8-mac.1/phone-ios-simulator.zip) | Apple Silicon，iOS Simulator 16 及以上。 |
+| harmony universal | 1.0.1 | [unsigned](https://github.com/aiphonebase/runtime/releases/download/v0.3.8-mac.1/phone.hap) | HarmonyOS API 22 开发包，供 DevEco Studio 调试。 |
 
 鸿蒙包未签名，需自行签名。iOS 包无法在真机安装。Android 预览证书 SHA-256 为 `c9d51e39ae54ceeb573703bf81d2d3a25d7fd134acf3c40bf27db96a52cdc3d7`。
