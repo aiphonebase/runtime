@@ -1,15 +1,15 @@
 {
-  "version": "v0.3.14",
+  "version": "v0.3.15",
   "assets": [
     {
       "platform": "windows",
       "arch": "x64",
       "kind": "preview",
-      "version": "0.3.12",
-      "note": "需 WebView2。自签名预览版，系统可能提示未知发布者。首次联网前可从开始菜单打开 Phone Runtime Preview Network。",
+      "version": "0.3.12.1",
+      "note": "安装器 0.3.12.1，内含 Runtime 0.3.12。修复卸载程序签名，升级保留用户数据。需 WebView2，自签名预览版，Windows 可能阻止运行。",
       "path": "windows/PhoneSetup.exe",
-      "sha256": "3f5424e66552a1f76a4fe787271835ddd2b1dbd542284e3df5ed3436e02daed4",
-      "bytes": 1084640,
+      "sha256": "ae066075abc0dc2f4e6728ffdf30b055adaae000477eebed1ac06ab2b8e2cf24",
+      "bytes": 1105792,
       "cdn": false
     },
     {
