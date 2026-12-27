@@ -1,5 +1,5 @@
 {
-  "version": "v0.3.17",
+  "version": "v0.3.18",
   "assets": [
     {
       "platform": "windows",
@@ -27,32 +27,32 @@
       "platform": "linux",
       "arch": "x64",
       "kind": "preview",
-      "version": "0.2.7",
-      "note": "支持隐藏窗口、并行加载及连续截图。解压后以普通用户运行 python3 install.py。需 glibc 2.38+、Chromium、libjansson、GIO、xdg-utils 和 gdbus。",
+      "version": "0.2.8",
+      "note": "独立待机窗口，置顶由桌面环境决定。解压后运行 python3 install.py。需 glibc 2.38+、Chromium、libjansson、GIO、xdg-utils 和 gdbus。",
       "path": "linux/phone-linux-x64.tar.gz",
-      "sha256": "29026703df2e5efe9005fb41aad988cc8c37285fc767b2ab0f1c36bbc791b113",
-      "bytes": 43586,
+      "sha256": "f66a97c445d79118e81296e22e1b3c254a4928595afcd43c026b41c6fdebf203",
+      "bytes": 46882,
       "cdn": true
     },
     {
       "platform": "linux",
       "arch": "arm64",
       "kind": "preview",
-      "version": "0.2.7",
-      "note": "支持隐藏窗口、并行加载及连续截图。解压后以普通用户运行 python3 install.py。需 glibc 2.38+、Chromium、libjansson、GIO、xdg-utils 和 gdbus。",
+      "version": "0.2.8",
+      "note": "独立待机窗口，置顶由桌面环境决定。解压后运行 python3 install.py。需 glibc 2.38+、Chromium、libjansson、GIO、xdg-utils 和 gdbus。",
       "path": "linux/phone-linux-arm64.tar.gz",
-      "sha256": "1843a33f28e2e98416d5dff40fbfd72394c96b6035039f7443fb44954b5b7b7e",
-      "bytes": 44011,
+      "sha256": "b7581b9c63cde7a901714a7e0cb31656b0717d832b923ddfc3f24836a3ee770a",
+      "bytes": 47294,
       "cdn": true
     },
     {
       "platform": "android",
       "arch": "universal",
       "kind": "preview",
-      "version": "0.1.7",
-      "note": "Android 8 起，沿用预览签名。支持隐藏开窗、页面脚本与截图。长按图标可配置代理。",
+      "version": "0.1.8",
+      "note": "Android 8 起，沿用预览签名。兼容设备支持系统画中画、前后台和电量查询。长按图标可配置代理。",
       "path": "android/phone-preview.apk",
-      "sha256": "1f3887cc46e56f69ecd484ea5c435b7a3d4507f143414554d47ac4ff3088fe00",
+      "sha256": "10fa420eb70177f6196a85d74515b6fab60e60053a9cd11b324b1367c464efc3",
       "bytes": 107177,
       "cdn": true
     },
@@ -71,11 +71,11 @@
       "platform": "harmony",
       "arch": "universal",
       "kind": "unsigned",
-      "version": "1.0.8",
-      "note": "HarmonyOS API 22 未签名开发包。支持后台开窗、浮窗与全屏切换。真机内测单独分发。",
+      "version": "1.0.9",
+      "note": "HarmonyOS API 22 未签名开发包。支持前后台、电量及省电状态，需自行签名。",
       "path": "harmony/phone.hap",
-      "sha256": "744175bf06813019d8fc84cd691427c87ec8f88a40489a08af126f2c7f103998",
-      "bytes": 165240,
+      "sha256": "8c7ca3bf9a5de5b151356e8effb243f3e26bd05e3fde6d3519b76d03333d4a93",
+      "bytes": 167984,
       "cdn": true
     }
   ]
