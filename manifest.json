@@ -1,5 +1,5 @@
 {
-  "version": "v0.3.16",
+  "version": "v0.3.17",
   "assets": [
     {
       "platform": "windows",
@@ -27,55 +27,55 @@
       "platform": "linux",
       "arch": "x64",
       "kind": "preview",
-      "version": "0.2.6",
-      "note": "解压后以普通用户运行 python3 install.py，注册网页唤起。需 glibc 2.38+、Chromium、libjansson、GIO、xdg-utils 和 gdbus。离线设置可用 ./phone-linux --phone-network。 代理面板可打开内置离线工具。",
+      "version": "0.2.7",
+      "note": "支持隐藏窗口、并行加载及连续截图。解压后以普通用户运行 python3 install.py。需 glibc 2.38+、Chromium、libjansson、GIO、xdg-utils 和 gdbus。",
       "path": "linux/phone-linux-x64.tar.gz",
-      "sha256": "67d7557d563ace4c1fcbae063015b901a26911285eefdaf38c132afa4371aab7",
-      "bytes": 41857,
+      "sha256": "29026703df2e5efe9005fb41aad988cc8c37285fc767b2ab0f1c36bbc791b113",
+      "bytes": 43586,
       "cdn": true
     },
     {
       "platform": "linux",
       "arch": "arm64",
       "kind": "preview",
-      "version": "0.2.6",
-      "note": "解压后以普通用户运行 python3 install.py，注册网页唤起。需 glibc 2.38+、Chromium、libjansson、GIO、xdg-utils 和 gdbus。离线设置可用 ./phone-linux --phone-network。 代理面板可打开内置离线工具。",
+      "version": "0.2.7",
+      "note": "支持隐藏窗口、并行加载及连续截图。解压后以普通用户运行 python3 install.py。需 glibc 2.38+、Chromium、libjansson、GIO、xdg-utils 和 gdbus。",
       "path": "linux/phone-linux-arm64.tar.gz",
-      "sha256": "e92c37df5c0ca6b637405609d87d5bcd9f63e8ed48d00d6c2cd7b7d367c61444",
-      "bytes": 42444,
+      "sha256": "1843a33f28e2e98416d5dff40fbfd72394c96b6035039f7443fb44954b5b7b7e",
+      "bytes": 44011,
       "cdn": true
     },
     {
       "platform": "android",
       "arch": "universal",
       "kind": "preview",
-      "version": "0.1.6",
-      "note": "Android 8 起，沿用预览签名。长按图标选择「网络代理」，无需登录。自定义代理需支持该功能的 WebView。 首次启动无网络时可使用内置桌面。",
+      "version": "0.1.7",
+      "note": "Android 8 起，沿用预览签名。支持隐藏开窗、页面脚本与截图。长按图标可配置代理。",
       "path": "android/phone-preview.apk",
-      "sha256": "4c838f3d80148bc1711dcd67ff972cb305049b03a7b18677a54b3f61d991ce88",
-      "bytes": 103081,
+      "sha256": "1f3887cc46e56f69ecd484ea5c435b7a3d4507f143414554d47ac4ff3088fe00",
+      "bytes": 107177,
       "cdn": true
     },
     {
       "platform": "ios",
       "arch": "arm64",
       "kind": "simulator",
-      "version": "0.2.5",
-      "note": "仅适用于 Apple Silicon 上的 iOS 16+ 模拟器。含内置离线工具，真机须通过 TestFlight 安装。",
+      "version": "0.2.6",
+      "note": "仅适用于 Apple Silicon 上的 iOS 16+ 模拟器。支持窗口控制、脚本、截图。iPhone 通过 TestFlight 内测。",
       "path": "ios/phone-ios-simulator.zip",
-      "sha256": "336370681915cdea6d70b2fab7e428de89146e92a90544766e9062af7e9c240f",
-      "bytes": 60116,
+      "sha256": "84590e3b89ff9eaf5f8acc3a47bae32976b6abf67bb81984abb2eaf10f00de75",
+      "bytes": 69117,
       "cdn": true
     },
     {
       "platform": "harmony",
       "arch": "universal",
       "kind": "unsigned",
-      "version": "1.0.7",
-      "note": "HarmonyOS API 22 未签名模拟器开发包，内含离线工具。真机请使用内测渠道。",
+      "version": "1.0.8",
+      "note": "HarmonyOS API 22 未签名开发包。支持后台开窗、浮窗与全屏切换。真机内测单独分发。",
       "path": "harmony/phone.hap",
-      "sha256": "ee5f1149cceb1788d66882fcf352d8e6169fda3c66d72b9e2284da0610f5fc88",
-      "bytes": 161932,
+      "sha256": "744175bf06813019d8fc84cd691427c87ec8f88a40489a08af126f2c7f103998",
+      "bytes": 165240,
       "cdn": true
     }
   ]
