@@ -26,21 +26,3 @@ Windows 安装器仅放在 GitHub Releases。Android 沿用预览签名。iPhone
 | android universal | 0.1.7 | [preview](https://github.com/aiphonebase/runtime/releases/download/v0.3.17/phone-preview.apk) | Android 8 起，沿用预览签名。支持隐藏开窗、页面脚本与截图。长按图标可配置代理。 |
 | ios arm64 | 0.2.6 | [simulator](https://github.com/aiphonebase/runtime/releases/download/v0.3.17/phone-ios-simulator.zip) | 仅适用于 Apple Silicon 上的 iOS 16+ 模拟器。支持窗口控制、脚本、截图。iPhone 通过 TestFlight 内测。 |
 | harmony universal | 1.0.8 | [unsigned](https://github.com/aiphonebase/runtime/releases/download/v0.3.17/phone.hap) | HarmonyOS API 22 未签名开发包。支持后台开窗、浮窗与全屏切换。真机内测单独分发。 |
-
-## v0.3.17 · 多窗口自动化
-
-[Phone 客户端下载](https://phone.yxsbase.win/?phone_download=1) · [校验值](SHA256SUMS)
-
-Android、鸿蒙和 Linux 支持创建隐藏窗口。Linux 改进最小化后的连续截图。更新 iOS 模拟器包。Windows 和 macOS 沿用原安装包，由 WebOS 下发编排模块。WebOS 按 phone.windows.v1 查询可用操作，请以设备实际返回结果为准。
-
-Windows 安装器仅放在 GitHub Releases。Android 沿用预览签名。iPhone、Apple TV 经 TestFlight 内测。鸿蒙公开包需自行签名，真机内测独立分发。
-
-| 平台 | 版本 | 渠道 | 说明 |
-|---|---|---|---|
-| windows x64 | 0.3.12.1 | [preview](https://github.com/aiphonebase/runtime/releases/download/v0.3.17/PhoneSetup.exe) | 安装器 0.3.12.1，内含 Runtime 0.3.12。修复卸载程序签名，升级保留用户数据。需 WebView2，自签名预览版，Windows 可能阻止运行。 |
-| macos arm64 | 0.3.13 | [release](https://github.com/aiphonebase/runtime/releases/download/v0.3.17/phone-mac.zip) | Apple Silicon，已通过 Apple 公证。自定义代理需 macOS 14+。可通过 --phone-network 打开离线工具。 |
-| linux x64 | 0.2.7 | [preview](https://github.com/aiphonebase/runtime/releases/download/v0.3.17/phone-linux-x64.tar.gz) | 支持隐藏窗口、并行加载及连续截图。解压后以普通用户运行 python3 install.py。需 glibc 2.38+、Chromium、libjansson、GIO、xdg-utils 和 gdbus。 |
-| linux arm64 | 0.2.7 | [preview](https://github.com/aiphonebase/runtime/releases/download/v0.3.17/phone-linux-arm64.tar.gz) | 支持隐藏窗口、并行加载及连续截图。解压后以普通用户运行 python3 install.py。需 glibc 2.38+、Chromium、libjansson、GIO、xdg-utils 和 gdbus。 |
-| android universal | 0.1.7 | [preview](https://github.com/aiphonebase/runtime/releases/download/v0.3.17/phone-preview.apk) | Android 8 起，沿用预览签名。支持隐藏开窗、页面脚本与截图。长按图标可配置代理。 |
-| ios arm64 | 0.2.6 | [simulator](https://github.com/aiphonebase/runtime/releases/download/v0.3.17/phone-ios-simulator.zip) | 仅适用于 Apple Silicon 上的 iOS 16+ 模拟器。支持窗口控制、脚本、截图。iPhone 通过 TestFlight 内测。 |
-| harmony universal | 1.0.8 | [unsigned](https://github.com/aiphonebase/runtime/releases/download/v0.3.17/phone.hap) | HarmonyOS API 22 未签名开发包。支持后台开窗、浮窗与全屏切换。真机内测单独分发。 |
