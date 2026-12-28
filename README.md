@@ -9,20 +9,20 @@
 - 本项目采用保守的体积预算。单个文件超过 5 MiB 或单版文件合计超过 15 MiB 时，超预算的包只发布到 GitHub Releases。这是项目约定，不是 CDN 官方配额。已压缩文件不保证能从 Git 增量压缩中获益。
 - 下载后核对 SHA-256。校验值用于发现传输错误，不替代操作系统代码签名。不要在现有登录配置上覆盖不同签名的构建。
 
-## v0.3.19 · 系统唤醒与后台任务
+## v0.3.20 · 按名称选择设备
 
 [Phone 客户端下载](https://phone.yxsbase.win/?phone_download=1) · [校验值](SHA256SUMS)
 
-Windows、Linux、Android、鸿蒙、macOS新增系统恢复事件。WebOS 合并计划提醒、恢复队列并重新核验任务。系统可能推迟执行，本版不保证杀进程后实时唤醒。
+WebOS 可通过只读接口获取系统提供的主机名、设备名称、平台和架构。本人云端 Agent 可按名称查找设备。名称相同或同一设备有多个标签时，需指定设备或标签。系统未提供主机名时可使用设备名或自定义名称。
 
-Windows 安装器仅放在 GitHub Releases。Android 沿用预览签名。iPhone、Apple TV 经 TestFlight 内测。鸿蒙公开包需自行签名，真机内测独立分发。
+Windows 安装器为自签名预览版，仅放在 GitHub Releases。Android 沿用预览签名。鸿蒙公开包需自行签名。iPhone 和 Apple TV 真机通过 TestFlight 内测。
 
 | 平台 | 版本 | 渠道 | 说明 |
 |---|---|---|---|
-| windows x64 | 0.3.14.0 | [preview](https://github.com/aiphonebase/runtime/releases/download/v0.3.19/PhoneSetup.exe) | Runtime 0.3.14。支持电源恢复和窗口定时提醒。需 WebView2，自签名预览版，Windows 可能阻止运行。升级保留用户数据。 |
-| macos arm64 | 0.3.14 | [release](https://github.com/aiphonebase/runtime/releases/download/v0.3.19/phone-mac.zip) | Apple Silicon，已通过 Apple 公证。支持睡眠恢复和窗口定时提醒。自定义代理需 macOS 14+。 |
-| linux x64 | 0.2.9 | [preview](https://github.com/aiphonebase/runtime/releases/download/v0.3.19/phone-linux-x64.tar.gz) | 按系统服务支持接收休眠恢复和网络信号。解压运行 python3 install.py，需 glibc 2.38+、Chromium、libjansson、GIO、xdg-utils 和 gdbus。 |
-| linux arm64 | 0.2.9 | [preview](https://github.com/aiphonebase/runtime/releases/download/v0.3.19/phone-linux-arm64.tar.gz) | 按系统服务支持接收休眠恢复和网络信号。解压运行 python3 install.py，需 glibc 2.38+、Chromium、libjansson、GIO、xdg-utils 和 gdbus。 |
-| android universal | 0.1.9 | [preview](https://github.com/aiphonebase/runtime/releases/download/v0.3.19/phone-preview.apk) | Android 8 起，沿用预览签名。支持网络、解锁提醒与一次性 JobScheduler 作业，系统可延迟执行。 |
-| ios arm64 | 0.2.6 | [simulator](https://github.com/aiphonebase/runtime/releases/download/v0.3.19/phone-ios-simulator.zip) | 仅适用于 Apple Silicon 上的 iOS 16+ 模拟器。支持窗口控制、脚本、截图。iPhone 通过 TestFlight 内测。 |
-| harmony universal | 1.0.10 | [unsigned](https://github.com/aiphonebase/runtime/releases/download/v0.3.19/phone.hap) | HarmonyOS API 22 未签名开发包，需自行签名。支持网络恢复和 WorkScheduler 一次性作业，调度时间由系统决定。 |
+| windows x64 | 0.3.15.0 | [preview](https://github.com/aiphonebase/runtime/releases/download/v0.3.20/PhoneSetup.exe) | Runtime 0.3.15。需 WebView2，自签名预览版，Windows 可能阻止运行。升级保留用户数据。 |
+| macos arm64 | 0.3.15 | [release](https://github.com/aiphonebase/runtime/releases/download/v0.3.20/phone-mac.zip) | Apple Silicon，已通过 Apple 公证。支持按主机名识别。自定义代理需 macOS 14+。 |
+| linux x64 | 0.2.10 | [preview](https://github.com/aiphonebase/runtime/releases/download/v0.3.20/phone-linux-x64.tar.gz) | 支持按主机名识别。解压运行 python3 install.py，需 glibc 2.38+、Chromium、libjansson、GIO、xdg-utils 和 gdbus。 |
+| linux arm64 | 0.2.10 | [preview](https://github.com/aiphonebase/runtime/releases/download/v0.3.20/phone-linux-arm64.tar.gz) | 支持按主机名识别。解压运行 python3 install.py，需 glibc 2.38+、Chromium、libjansson、GIO、xdg-utils 和 gdbus。 |
+| android universal | 0.1.10 | [preview](https://github.com/aiphonebase/runtime/releases/download/v0.3.20/phone-preview.apk) | Android 8 起，沿用预览签名。WebOS 可读取系统提供的设备名称。 |
+| ios arm64 | 0.2.28 | [simulator](https://github.com/aiphonebase/runtime/releases/download/v0.3.20/phone-ios-simulator.zip) | 仅用于 Apple Silicon 上的 iOS 16+ 模拟器。iPhone 通过 TestFlight 内测。 |
+| harmony universal | 1.0.11 | [unsigned](https://github.com/aiphonebase/runtime/releases/download/v0.3.20/phone.hap) | HarmonyOS API 22 未签名开发包，需自行签名。设备名称取决于系统可用信息。 |
