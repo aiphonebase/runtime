@@ -1,15 +1,15 @@
 {
-  "version": "v0.3.21",
+  "version": "v0.3.22",
   "assets": [
     {
       "platform": "windows",
       "arch": "x64",
       "kind": "preview",
-      "version": "0.3.16.2",
-      "note": "Runtime 0.3.16。需 WebView2。可选用已安装的 Chrome 打开网站，无需插件。自签名预览版，Windows 可能阻止运行。升级保留用户数据。",
+      "version": "0.3.17.0",
+      "note": "Runtime 0.3.17。需 WebView2。可选用本机 Chrome 应用窗口，支持 WebOS 关联标签，无需插件。自签名预览版，Windows 可能阻止运行。升级保留用户数据。",
       "path": "windows/PhoneSetup.exe",
-      "sha256": "d309a490c97d4780d2e04e4b73f9f0ddc3fe05ff7ab6a70f6db75e68a767fc7c",
-      "bytes": 1177976,
+      "sha256": "8359cebbeb65f98ba133e593dc30fb0fe35d8c542e79399b84b1afcf20a06c06",
+      "bytes": 1186056,
       "cdn": false
     },
     {
